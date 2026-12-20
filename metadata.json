@@ -1,0 +1,6 @@
+{
+  "name": "Play Store",
+  "description": "Discover, search, install, review, and manage Android apps and games in a bright Material 3 storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
